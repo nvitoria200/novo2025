@@ -1,0 +1,31 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #b070b3; /* Fundo cinza claro */
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    color: #0056b3; /* Azul escuro */
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+img {
+    max-width: 90%; /* A imagem não vai exceder 90% da largura da tela */
+    height: auto; /* Mantém a proporção da imagem */
+    border: 5px solid #007bff; /* Borda azul */
+    border-radius: 15px; /* Cantos arredondados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra suave */
+    transition: transform 0.3s ease-in-out; /* Transição para o efeito hover */
+}
+
+img:hover {
+    transform: scale(1.03); /* Aumenta um pouco a imagem ao passar o mouse */
+}
